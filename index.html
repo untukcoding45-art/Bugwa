@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bug Whatsapp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <form class="form" id="myForm">
+    <div class="headingform">Bug Whatsapp V.1 by.Rylee</div>
+    <div class="keterangan"> <i>Masukan Nomor Whatsapp Yang Ingin Anda Bug Jangan Di salah Gunakan!!!</i> </div>
+    <div class="input-nomor">
+      <label for="nomor">No:</label>
+      <input type="tel" name="tel" id="tel" placeholder="08XX-XXXX-XXXX"/>
+    </div>
+    <div class="keterangan"> <i>Wajib Menggunakan Awalan 08 Tidak boleh +62 Jika Salah Akan Erorr</i> </div>
+    <div class="Pilih-head"> Pilih opsi Di bawah Ini: </div>
+    <div class="pilih-opsi">
+      <select class="select" name="Bug" id="opsi">
+        <option value="">Pilih Opsi</option>
+        <option value="Bug Spam">Bug Spam</option>
+        <option value="Baned">Baned</option>
+        <option value="Unband">Unband</option>
+        <option value="Virtext Low"> Virtext Low</option>
+        <option value="Virtext Ganass"> Virtext Ganass</option>
+      </select>
+    </div>
+    <button class="button" type="submit">Konfirmasi</button>
+  </form>
+
+<section class="hub">
+  <div class="hubungi-kami">
+  <h2>Hubungi Kami</h2>
+  <p>Email: untukcoding45@email.com</p>
+  <p>Phone: 0812-XXXX-XXXX</p>
+  <p>Alamat: PT.Bug Wa,Jakarta</p>
+  <form id="hubungi-kami-form">
+    <textarea id="pesan" placeholder="Ketik Pesan"></textarea>
+    <button class="button"type="submit">Kirim</button>
+  </form>
+</div>
+
+</section>
+  <script>
+    const myForm = document.getElementById('myForm');
+    myForm.addEventListener('submit', function(event) {
+      event.preventDefault();
+      var nomor = document.getElementById('tel').value;
+      var opsi = document.getElementById('opsi').value;
+
+      if (confirm('Nomor: ' + nomor + '\nOpsi: ' + opsi + '\n\nSedang Di proses...')) {
+        alert('nomor: '+ nomor + '\nGagal\n' + opsi + 'eroorrrr' + '#Rylee');
+        // Tambahkan kode proses di sini
+      } else {
+        // Reset form
+        document.getElementById('myForm').reset();
+      }
+    });
+    
+  document.getElementById('hubungi-kami-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    var pesan = document.getElementById('pesan').value;
+    var email = 'untukcoding45@email.com';
+    var subject = 'Laporan';
+    var url = 'mailto:' + email + '?subject=' + subject + '&body=' + pesan;
+    window.location.href = url;
+  });
+  </script>
+</body>
+</html>
